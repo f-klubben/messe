@@ -833,3 +833,13 @@ h3 {
         transform: none;
     }
 }
+#logo{
+    height: 250px;
+    resize: both;
+}
+#fklub-logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%
+}
