@@ -1,0 +1,23 @@
+[
+    {
+        "name": "Bluefjord Robotics",
+        "slug": "bluefjord-robotics",
+        "logo": "bluefjord-robotics.jpg",
+        "industry": "Robotteknologi",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+        "name": "Limfjord Analytics",
+        "slug": "limfjord-analytics",
+        "logo": "limfjord-analytics.jpg",
+        "industry": "Dataanalyse",
+        "description": "Integer at magna vitae justo finibus aliquet."
+    },
+    {
+        "name": "Nordkraft Tech",
+        "slug": "nordkraft-tech",
+        "logo": "nordkraft-tech.jpg",
+        "industry": "Industriel software",
+        "description": "Donec vel velit ac risus luctus luctus."
+    }
+]

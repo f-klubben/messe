@@ -1,12 +1,268 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>F-messe</title> 
-    
+    <title>F-Messe | Jobmesse</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <header class="site-header">
+        <a class="brand" href="#top" aria-label="F-Messe forside">F-Messe</a>
+        <nav class="nav-links" aria-label="Hovednavigation">
+            <a href="#about">Om messen</a>
+            <a href="#locations">Lokationer</a>
+            <a href="#program">Program</a>
+            <a class="nav-cta" href="#register">Tilmeld</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero parallax-section" data-speed="0.25">
+            <div class="parallax-layer" style="background-image: url('Assets/20251029_105602.jpg');"></div>
+            <div class="hero-shade"></div>
+            <div class="hero-content">
+                <p class="kicker">Jobmesse for IT-studerende</p>
+                <h1>F-Messe</h1>
+                <p class="hero-copy">Mød IT-virksomheder i København og Aalborg, udforsk tekniske projekter, og gør en god samtale til din næste mulighed.</p>
+                <div class="hero-actions">
+                    <a class="button primary" href="#register">Sikr din plads</a>
+                    <a class="button secondary" href="#locations">Se lokationer</a>
+                </div>
+            </div>
+            <div class="event-strip" aria-label="Detaljer om arrangementerne">
+                <span>København · 1. oktober 2026</span>
+                <span>Aalborg · 28. oktober 2026</span>
+                <span>Oplæg, stande, netværk</span>
+            </div>
+        </section>
+
+        <section class="intro" id="about">
+            <div>
+                <p class="section-label">Hvad kan du forvente</p>
+                <h2>To messer, to byer og virksomheder målrettet IT-profiler.</h2>
+            </div>
+            <div class="intro-copy">
+                <p>I år udvider vi F-Messen, så den både finder sted i København og Aalborg. Det giver flere IT-virksomheder, flere studerende og flere relevante møder.</p>
+                <p>Kom og mød mennesker, der arbejder med software, data, sikkerhed, infrastruktur og digitale produkter. Vi samler de rigtige folk i rummet, så der er plads til de gode samtaler.</p>
+            </div>
+        </section>
+
+        <section class="image-band">
+            <img src="Assets/img1.png" alt="Travl jobmesse med studerende og virksomhedsstande">
+            <div class="band-copy">
+                <p class="section-label">På messen</p>
+                <h2>Virksomhedsstande, korte demoer og samtaler målrettet IT-studerende.</h2>
+            </div>
+        </section>
+
+        <section class="locations" id="locations" aria-labelledby="locations-heading">
+            <div class="section-heading">
+                <p class="section-label">Lokationer</p>
+                <h2 id="locations-heading">Vælg den messe, der passer dig</h2>
+                <p>F-Messe afholdes i to byer med forskellige datoer og separate IT-lineups, så du kan vælge den lokation, der passer bedst.</p>
+            </div>
+
+            <div class="location-stack">
+                <article class="location-panel" aria-labelledby="copenhagen-heading">
+                    <div class="location-info">
+                        <p class="section-label">København</p>
+                        <h3 id="copenhagen-heading">F-Messe København</h3>
+                        <dl>
+                            <div>
+                                <dt>Dato</dt>
+                                <dd>1. oktober 2026</dd>
+                            </div>
+                            <div>
+                                <dt>Sted</dt>
+                                <dd>Adresse følger, København</dd>
+                            </div>
+                        </dl>
+                        <div class="countdown" data-countdown data-event-date="2026-10-01T09:00:00+02:00" aria-label="Nedtælling til F-Messe København">
+                            <div>
+                                <strong data-days>00</strong>
+                                <span>Dage</span>
+                            </div>
+                            <div>
+                                <strong data-hours>00</strong>
+                                <span>Timer</span>
+                            </div>
+                            <div>
+                                <strong data-minutes>00</strong>
+                                <span>Min.</span>
+                            </div>
+                            <div>
+                                <strong data-seconds>00</strong>
+                                <span>Sek.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-shell" data-company-source="companies/copenhagen/companies.json" data-logo-base="companies/copenhagen">
+                        <button class="carousel-button prev" type="button" aria-label="Forrige virksomheder i København">
+                            <span aria-hidden="true">&#8592;</span>
+                        </button>
+                        <div class="carousel-viewport" tabindex="0">
+                            <div class="carousel-track" aria-live="polite"></div>
+                        </div>
+                        <button class="carousel-button next" type="button" aria-label="Næste virksomheder i København">
+                            <span aria-hidden="true">&#8594;</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="location-panel" aria-labelledby="aalborg-heading">
+                    <div class="location-info">
+                        <p class="section-label">Aalborg</p>
+                        <h3 id="aalborg-heading">F-Messe Aalborg</h3>
+                        <dl>
+                            <div>
+                                <dt>Dato</dt>
+                                <dd>28. oktober 2026</dd>
+                            </div>
+                            <div>
+                                <dt>Sted</dt>
+                                <dd>Cassiopeia, Selma Lagerløfs Vej 300, 9220 Aalborg Øst</dd>
+                            </div>
+                        </dl>
+                        <div class="countdown" data-countdown data-event-date="2026-10-28T09:00:00+01:00" aria-label="Nedtælling til F-Messe Aalborg">
+                            <div>
+                                <strong data-days>00</strong>
+                                <span>Dage</span>
+                            </div>
+                            <div>
+                                <strong data-hours>00</strong>
+                                <span>Timer</span>
+                            </div>
+                            <div>
+                                <strong data-minutes>00</strong>
+                                <span>Min.</span>
+                            </div>
+                            <div>
+                                <strong data-seconds>00</strong>
+                                <span>Sek.</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-shell" data-company-source="companies/aalborg/companies.json" data-logo-base="companies/aalborg">
+                        <button class="carousel-button prev" type="button" aria-label="Forrige virksomheder i Aalborg">
+                            <span aria-hidden="true">&#8592;</span>
+                        </button>
+                        <div class="carousel-viewport" tabindex="0">
+                            <div class="carousel-track" aria-live="polite"></div>
+                        </div>
+                        <button class="carousel-button next" type="button" aria-label="Næste virksomheder i Aalborg">
+                            <span aria-hidden="true">&#8594;</span>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="split parallax-section" data-speed="0.18">
+            <div class="parallax-layer" style="background-image: url('Assets/img1.png');"></div>
+            <div class="split-overlay"></div>
+            <div class="split-content">
+                <p class="section-label">Hvorfor deltage</p>
+                <h2>Kom nysgerrig. Gå hjem med navne, noter og næste skridt.</h2>
+                <p>F-Messen er målrettet IT-studerende og virksomheder med tekniske teams. Uanset om du leder efter projektsamarbejde, studiejob eller indblik i branchen, er dagen skabt til at udvide dit netværk.</p>
+            </div>
+        </section>
+
+        <section class="photo-grid" aria-labelledby="photos-heading">
+            <div class="section-heading">
+                <p class="section-label">Øjeblikke</p>
+                <h2 id="photos-heading">Rummet, oplæggene og energien.</h2>
+            </div>
+            <div class="photo-strip">
+                <img src="Assets/20251103102549-b5568bee-me.png" alt="Studerende samlet i et auditorium">
+                <img src="Assets/20251103102942-bb15b601-me.png" alt="Præsentation under jobmessen">
+                <img src="Assets/20251103103115-8231ceda-me.png" alt="Studerende lytter under F-Messe">
+                <img src="Assets/20251103104159-8f67d903-me.png" alt="Deltagere samlet til F-Messe">
+                <img src="Assets/20251103104550-41fe69fb-me.png" alt="Studerende og virksomheder mødes">
+            </div>
+        </section>
+
+        <section class="program" id="program">
+            <div class="section-heading">
+                <p class="section-label">Program</p>
+                <h2>Dagens forløb i København og Aalborg</h2>
+                <p>Begge messer er bygget op omkring korte IT-faglige oplæg, tid ved standene og god plads til samtaler.</p>
+            </div>
+            <div class="program-stack">
+                <article class="program-panel" aria-labelledby="program-copenhagen">
+                    <div class="program-title">
+                        <p class="section-label">København</p>
+                        <h3 id="program-copenhagen">1. oktober 2026</h3>
+                    </div>
+                    <div class="program-grid">
+                        <article>
+                            <span>09:00</span>
+                            <h3>Ankomst og kaffe</h3>
+                            <p>Find ind, hent navneskilt, og få overblik over virksomhederne i salen.</p>
+                        </article>
+                        <article>
+                            <span>10:00</span>
+                            <h3>Velkomst og introduktion</h3>
+                            <p>Vi sætter scenen for dagen og præsenterer de tekniske spor, virksomheder og standbesøg.</p>
+                        </article>
+                        <article>
+                            <span>11:00</span>
+                            <h3>Virksomheder på scenen</h3>
+                            <p>Hør korte pitches om softwareprojekter, studiejob og samarbejdsmuligheder.</p>
+                        </article>
+                        <article>
+                            <span>13:00</span>
+                            <h3>Åbne stande</h3>
+                            <p>Tal direkte med virksomhederne, stil spørgsmål, og følg op på de oplæg, der fangede dig.</p>
+                        </article>
+                    </div>
+                </article>
+
+                <article class="program-panel" aria-labelledby="program-aalborg">
+                    <div class="program-title">
+                        <p class="section-label">Aalborg</p>
+                        <h3 id="program-aalborg">28. oktober 2026</h3>
+                    </div>
+                    <div class="program-grid">
+                        <article>
+                            <span>09:30</span>
+                            <h3>Ankomst i Cassiopeia</h3>
+                            <p>Start dagen roligt, find programmet, og se hvilke virksomheder du vil møde først.</p>
+                        </article>
+                        <article>
+                            <span>10:30</span>
+                            <h3>Pitchrunde</h3>
+                            <p>Få et hurtigt indblik i, hvad Aalborgs IT-virksomheder arbejder med og søger efter.</p>
+                        </article>
+                        <article>
+                            <span>12:00</span>
+                            <h3>Dialog ved standene</h3>
+                            <p>Brug tiden på konkrete spørgsmål om teknologier, CV-snak og mulige næste skridt.</p>
+                        </article>
+                        <article>
+                            <span>15:00</span>
+                            <h3>Netværk og afrunding</h3>
+                            <p>Følg op på dagens samtaler, udveksl kontaktinfo, og land de aftaler, der skal videre.</p>
+                        </article>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="register" id="register">
+            <div>
+                <p class="section-label">Klar</p>
+                <h2>Tag dit CV, dine spørgsmål og et par stærke ideer med.</h2>
+            </div>
+            <a class="button primary dark" href="mailto:hello@f-messe.example">Tilmeld interesse</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>F-Messe</span>
+        <span>Jobmesse for nysgerrige studerende og ambitiøse virksomheder.</span>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
