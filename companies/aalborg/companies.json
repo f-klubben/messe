@@ -1,23 +1,98 @@
 [
     {
-        "name": "Bluefjord Robotics",
-        "slug": "bluefjord-robotics",
-        "logo": "bluefjord-robotics.jpg",
-        "industry": "Robotteknologi",
-        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+        "name": "BEUMER Group",
+        "slug": "beumer-group",
+        "logo": "beumer-group.png",
+        "backgroundColor": "#000000",
+        "industry": "Intralogistik",
+        "description": "Global virksomhed med fokus på automatiserede logistikløsninger."
     },
     {
-        "name": "Limfjord Analytics",
-        "slug": "limfjord-analytics",
-        "logo": "limfjord-analytics.jpg",
-        "industry": "Dataanalyse",
-        "description": "Integer at magna vitae justo finibus aliquet."
+        "name": "Bluestar PLM",
+        "slug": "bluestar-plm",
+        "logo": "bluestar-plm.png",
+        "backgroundColor": "#0f172a",
+        "industry": "PLM og manufacturing software",
+        "description": "PLM-løsninger bygget til Dynamics 365 og produktdata."
     },
     {
-        "name": "Nordkraft Tech",
-        "slug": "nordkraft-tech",
-        "logo": "nordkraft-tech.jpg",
-        "industry": "Industriel software",
-        "description": "Donec vel velit ac risus luctus luctus."
+        "name": "Born",
+        "slug": "born",
+        "logo": "born.png",
+        "backgroundColor": "#000000",
+        "industry": "Fertilitetsservice",
+        "description": "Dansk fertilitets- og donorsamarbejde med base i Aalborg."
+    },
+    {
+        "name": "CEGO",
+        "slug": "cego",
+        "logo": "cego.png",
+        "backgroundColor": "#000000",
+        "industry": "Spiludvikling",
+        "description": "Aalborg-baseret spilvirksomhed med fokus på digital underholdning."
+    },
+    {
+        "name": "Coolshop",
+        "slug": "coolshop",
+        "logo": "coolshop.png",
+        "backgroundColor": "#ffffff",
+        "industry": "E-handel",
+        "description": "Stor dansk webshop med base i Nordjylland."
+    },
+    {
+        "name": "Norlys Energy Trading",
+        "slug": "norlys-energy-trading",
+        "logo": "norlys-energy-trading.svg",
+        "backgroundColor": "#0f172a",
+        "industry": "Energi",
+        "description": "Aalborg-baseret energihandel og markedsløsninger."
+    },
+    {
+        "name": "Subaio",
+        "slug": "subaio",
+        "logo": "subaio.svg",
+        "backgroundColor": "#0f172a",
+        "industry": "Fintech",
+        "description": "Aalborg fintech med fokus på finansiel klarhed og bankdata."
+    },
+    {
+        "name": "Trifork",
+        "slug": "trifork",
+        "logo": "trifork.svg",
+        "backgroundColor": "#ffffff",
+        "industry": "Softwareudvikling",
+        "description": "Teknologivirksomhed med stærk tilstedeværelse i Aalborg."
+    },
+    {
+        "name": "VR Byen",
+        "slug": "vr-byen",
+        "logo": "vr-byen.png",
+        "backgroundColor": "#59754d",
+        "industry": "VR og oplevelser",
+        "description": "Virksomhed der arbejder med virtual reality-oplevelser."
+    },
+    {
+        "name": "AJC",
+        "slug": "ajc",
+        "logo": "ajc.svg",
+        "backgroundColor": "#2a2c6a",
+        "industry": "Studenterkonsulent",
+        "description": "Studenterdrevet konsulenthus fra Aalborg Universitet."
+    },
+    {
+        "name": "MC Media",
+        "slug": "mc-media",
+        "logo": "mc-media.png",
+        "backgroundColor": "#ffffff",
+        "industry": "Music tech",
+        "description": "Teknologivirksomhed med fokus på copyright og media assets."
+    },
+    {
+        "name": "Supercomputer Klubben",
+        "slug": "supercomputer-klubben",
+        "logo": "supercomputer-klubben.svg",
+        "backgroundColor": "#0f172a",
+        "industry": "Studenterforening",
+        "description": "Studenterdrevet forening med fokus på high-performance computing."
     }
 ]

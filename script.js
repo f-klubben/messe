@@ -1,4 +1,4 @@
-const header = document.querySelector(".site-header");
+﻿﻿const header = document.querySelector(".site-header");
 const parallaxSections = [...document.querySelectorAll(".parallax-section")];
 const carouselShells = [...document.querySelectorAll(".carousel-shell")];
 const countdowns = [...document.querySelectorAll("[data-countdown]")];
@@ -31,6 +31,9 @@ function updateParallax() {
 function createCompanyCard(company, logoBase) {
     const article = document.createElement("article");
     article.className = "company-card";
+    if (company.backgroundColor) {
+        article.style.setProperty("--company-logo-bg", company.backgroundColor);
+    }
 
     const image = document.createElement("img");
     image.src = `${logoBase}/${company.logo}`;
@@ -42,6 +45,22 @@ function createCompanyCard(company, logoBase) {
 
     article.append(image, title);
     return article;
+}
+
+function populateCarousel(shell, items, createCard) {
+    const track = shell.querySelector(".carousel-track");
+
+    if (!track) {
+        return;
+    }
+
+    const fragment = document.createDocumentFragment();
+
+    for (const item of items) {
+        fragment.append(createCard(item));
+    }
+
+    track.replaceChildren(fragment);
 }
 
 async function loadCompanies(shell) {
@@ -61,13 +80,7 @@ async function loadCompanies(shell) {
         }
 
         const companies = await response.json();
-        const fragment = document.createDocumentFragment();
-
-        for (const company of companies) {
-            fragment.append(createCompanyCard(company, logoBase));
-        }
-
-        track.replaceChildren(fragment);
+        populateCarousel(shell, companies, (company) => createCompanyCard(company, logoBase));
         setupCarousel(shell);
     } catch (error) {
         track.innerHTML = '<p class="carousel-error">Virksomhedslisten kunne ikke indlæses.</p>';
@@ -85,11 +98,17 @@ function setupCarousel(shell) {
         return;
     }
 
+    if (track.children.length < 4) {
+        shell.classList.add("is-static-carousel");
+        track.dataset.ready = "true";
+        return;
+    }
+
     track.innerHTML += track.innerHTML;
     track.dataset.ready = "true";
 
     const getStep = () => {
-        const card = track.querySelector(".company-card");
+        const card = track.firstElementChild;
         if (!card) {
             return 260;
         }
@@ -186,7 +205,10 @@ function onScroll() {
 }
 
 for (const shell of carouselShells) {
-    loadCompanies(shell);
+    if (shell.dataset.companySource) {
+        loadCompanies(shell);
+    }
+
 }
 
 setupReveal();
@@ -197,3 +219,7 @@ updateCountdowns();
 window.addEventListener("scroll", onScroll, { passive: true });
 window.addEventListener("resize", updateParallax);
 window.setInterval(updateCountdowns, 1000);
+
+
+
+

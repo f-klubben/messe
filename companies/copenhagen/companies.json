@@ -1,23 +1,10 @@
 [
     {
-        "name": "Northline Systems",
-        "slug": "northline-systems",
-        "logo": "northline-systems.jpg",
-        "industry": "Softwareudvikling",
-        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
-    },
-    {
-        "name": "Vector Labs",
-        "slug": "vector-labs",
-        "logo": "vector-labs.jpg",
-        "industry": "Data og AI",
-        "description": "Integer at magna vitae justo finibus aliquet."
-    },
-    {
-        "name": "BrightWorks",
-        "slug": "brightworks",
-        "logo": "brightworks.jpg",
-        "industry": "Produktdesign",
-        "description": "Donec vel velit ac risus luctus luctus."
+        "name": "Born",
+        "slug": "born",
+        "logo": "born.png",
+        "backgroundColor": "#000000",
+        "industry": "Fertilitetsservice",
+        "description": "Dansk fertilitets- og donorsamarbejde med base i Aalborg."
     }
 ]
