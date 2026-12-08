@@ -81,8 +81,22 @@ a {
 }
 
 .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
     font-size: 1.05rem;
     font-weight: 850;
+}
+
+.brand-logo {
+    width: 34px;
+    height: 34px;
+    filter: invert(1);
+}
+
+.brand-affiliation {
+    font-weight: 600;
+    opacity: 0.88;
 }
 
 .nav-links {
@@ -338,12 +352,16 @@ h3 {
     margin-bottom: 40px;
 }
 
-.section-heading p:last-child {
+.section-heading p:last-of-type {
     max-width: 640px;
     margin: 0;
     color: var(--muted);
     font-size: 1.05rem;
     line-height: 1.6;
+}
+
+.about-cta {
+    justify-self: start;
 }
 
 .location-stack {
@@ -800,6 +818,12 @@ h3 {
     }
     100% {
         transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 1000px) {
+    .brand-affiliation {
+        display: none;
     }
 }
 
