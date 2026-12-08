@@ -32,14 +32,6 @@
         "description": "Aalborg-baseret spilvirksomhed med fokus på digital underholdning."
     },
     {
-        "name": "Coolshop",
-        "slug": "coolshop",
-        "logo": "coolshop.png",
-        "backgroundColor": "#ffffff",
-        "industry": "E-handel",
-        "description": "Stor dansk webshop med base i Nordjylland."
-    },
-    {
         "name": "Norlys Energy Trading",
         "slug": "norlys-energy-trading",
         "logo": "norlys-energy-trading.svg",
@@ -88,11 +80,42 @@
         "description": "Teknologivirksomhed med fokus på copyright og media assets."
     },
     {
-        "name": "Supercomputer Klubben",
-        "slug": "supercomputer-klubben",
-        "logo": "supercomputer-klubben.svg",
-        "backgroundColor": "#0f172a",
-        "industry": "Studenterforening",
-        "description": "Studenterdrevet forening med fokus på high-performance computing."
+        "name": "Cryos",
+        "slug": "cryos",
+        "logo": "cryos.svg",
+        "industry": "Fertilitetsservice"
+    },
+    {
+        "name": "IMC Trading",
+        "slug": "imc-trading",
+        "logo": "imc-trading.svg",
+        "industry": "Finansiel handel"
+    },
+    {
+        "name": "IDA",
+        "slug": "ida",
+        "logo": "ida.svg",
+        "backgroundColor": "#16171a",
+        "industry": "Fagforening"
+    },
+    {
+        "name": "Trailblaze",
+        "slug": "trailblaze",
+        "logo": "trailblaze.png",
+        "industry": "Studiejob og rekruttering"
+    },
+    {
+        "name": "Bankdata",
+        "slug": "bankdata",
+        "logo": "bankdata.svg",
+        "backgroundColor": "#16171a",
+        "industry": "Software til finanssektoren"
+    },
+    {
+        "name": "Prosa",
+        "slug": "prosa",
+        "logo": "prosa.svg",
+        "backgroundColor": "#16171a",
+        "industry": "Fagforening"
     }
 ]
