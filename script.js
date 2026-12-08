@@ -1,4 +1,4 @@
-﻿﻿const header = document.querySelector(".site-header");
+﻿const header = document.querySelector(".site-header");
 const parallaxSections = [...document.querySelectorAll(".parallax-section")];
 const carouselShells = [...document.querySelectorAll(".carousel-shell")];
 const countdowns = [...document.querySelectorAll("[data-countdown]")];
@@ -33,6 +33,15 @@ function createCompanyCard(company, logoBase) {
     article.className = "company-card";
     if (company.backgroundColor) {
         article.style.setProperty("--company-logo-bg", company.backgroundColor);
+    }
+
+    if (!company.logo) {
+        article.classList.add(company.placeholder ? "is-placeholder" : "is-wordmark");
+
+        const label = document.createElement("p");
+        label.textContent = company.name;
+        article.append(label);
+        return article;
     }
 
     const image = document.createElement("img");

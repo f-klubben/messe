@@ -553,6 +553,49 @@ h3 {
     padding: 16px;
 }
 
+.company-card.is-placeholder,
+.company-card.is-wordmark,
+.company-card.is-placeholder:hover,
+.company-card.is-wordmark:hover {
+    grid-template-rows: 1fr;
+    min-height: 176px;
+    padding: 24px;
+    box-shadow: none;
+    transform: none;
+}
+
+.company-card.is-placeholder {
+    border: 1px dashed rgba(22, 23, 26, 0.26);
+    background: #f8fafb;
+}
+
+.company-card.is-wordmark {
+    background: var(--company-logo-bg, #f8fafb);
+}
+
+.company-card.is-placeholder p,
+.company-card.is-wordmark p {
+    align-self: center;
+    justify-self: center;
+    margin: 0;
+    text-align: center;
+}
+
+.company-card.is-placeholder p {
+    color: var(--muted);
+    font-size: 1.05rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+}
+
+.company-card.is-wordmark p {
+    color: var(--ink);
+    font-size: 1.5rem;
+    font-weight: 850;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+}
+
 .carousel-button {
     display: inline-grid;
     place-items: center;

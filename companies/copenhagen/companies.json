@@ -1,10 +1,6 @@
 [
     {
-        "name": "Born",
-        "slug": "born",
-        "logo": "born.png",
-        "backgroundColor": "#000000",
-        "industry": "Fertilitetsservice",
-        "description": "Dansk fertilitets- og donorsamarbejde med base i Aalborg."
+        "name": "Din virksomhed",
+        "placeholder": true
     }
 ]
